@@ -1,0 +1,647 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Aptitude Prep | LetsPrep</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <link rel="stylesheet" href="aptitude.css">
+</head>
+
+<body>
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<!-- =====================================================
+     NAVIGATION BAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+        <!-- LOGO -->
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </span>
+
+            <span>
+                Lets<span>Prep</span>
+            </span>
+
+        </a>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="nav-menu" id="navMenu">
+
+            <a href="index.html"
+               class="nav-link">
+                Home
+            </a>
+
+            <a href="dashboard.html"
+               class="nav-link">
+                Dashboard
+            </a>
+
+            <a href="aptitude.html"
+               class="nav-link">
+                Aptitude Prep
+            </a>
+
+            <a href="dsa.html"
+               class="nav-link">
+                DSA Sheet
+            </a>
+
+            <a href="companies.html"
+               class="nav-link">
+                Company Resources
+            </a>
+
+            <a href="eligibility.html"
+               class="nav-link">
+                Eligibility &amp; Criteria
+            </a>
+
+            <a href="resume.html"
+               class="nav-link">
+                Resume Prep
+            </a>
+
+
+            <!-- MOBILE LOGIN -->
+
+            <button class="login-btn mobile-login"
+                    onclick="openLogin()">
+
+                <i class="fa-solid fa-user"></i>
+
+                Student Login
+
+            </button>
+
+        </nav>
+
+
+        <!-- DESKTOP LOGIN -->
+
+        <button class="login-btn desktop-login"
+                onclick="openLogin()">
+
+            <i class="fa-solid fa-user"></i>
+
+            Student Login
+
+        </button>
+
+
+        <!-- MOBILE MENU -->
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+    </div>
+
+</header>
+
+<!-- =====================================================
+     MAIN CONTENT
+===================================================== -->
+
+<main>
+
+    <!-- HERO -->
+
+    <section class="aptitude-hero">
+
+        <div class="hero-content">
+
+            <div class="hero-badge">
+                <i class="fa-solid fa-bullseye"></i>
+                Placement Aptitude Practice
+            </div>
+
+            <h1>
+                Crack Aptitude,
+                <span>Crack Placements.</span>
+            </h1>
+
+            <p>
+                Practice quantitative aptitude, logical reasoning and
+                verbal ability questions designed for placement preparation.
+            </p>
+
+            <div class="hero-stats">
+
+                <div class="hero-stat">
+                    <strong id="totalQuestionsHero">24</strong>
+                    <span>Questions</span>
+                </div>
+
+                <div class="hero-stat">
+                    <strong>6</strong>
+                    <span>Topics</span>
+                </div>
+
+                <div class="hero-stat">
+                    <strong id="heroSolved">0</strong>
+                    <span>Solved</span>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="hero-illustration">
+
+            <div class="floating-card card-one">
+                <i class="fa-solid fa-calculator"></i>
+                <span>Quantitative</span>
+            </div>
+
+            <div class="floating-card card-two">
+                <i class="fa-solid fa-brain"></i>
+                <span>Reasoning</span>
+            </div>
+
+            <div class="floating-card card-three">
+                <i class="fa-solid fa-comments"></i>
+                <span>Verbal</span>
+            </div>
+
+            <div class="hero-circle">
+                <i class="fa-solid fa-chart-line"></i>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         TOPIC CARDS
+    ================================================== -->
+
+    <section class="topics-section">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="section-label">Practice by topic</span>
+
+                <h2>
+                    Choose your aptitude topic
+                </h2>
+            </div>
+
+            <p>
+                Start with the topic you want to improve.
+            </p>
+
+        </div>
+
+
+        <div class="topic-grid">
+
+            <button class="topic-card active" data-topic="all">
+
+                <div class="topic-icon purple">
+                    <i class="fa-solid fa-layer-group"></i>
+                </div>
+
+                <div>
+                    <h3>All Topics</h3>
+                    <p>Mixed practice</p>
+                </div>
+
+                <span class="topic-count">24</span>
+
+            </button>
+
+
+            <button class="topic-card" data-topic="quantitative">
+
+                <div class="topic-icon blue">
+                    <i class="fa-solid fa-calculator"></i>
+                </div>
+
+                <div>
+                    <h3>Quantitative</h3>
+                    <p>Numbers & maths</p>
+                </div>
+
+                <span class="topic-count">8</span>
+
+            </button>
+
+
+            <button class="topic-card" data-topic="logical">
+
+                <div class="topic-icon mint">
+                    <i class="fa-solid fa-brain"></i>
+                </div>
+
+                <div>
+                    <h3>Logical Reasoning</h3>
+                    <p>Patterns & logic</p>
+                </div>
+
+                <span class="topic-count">6</span>
+
+            </button>
+
+
+            <button class="topic-card" data-topic="verbal">
+
+                <div class="topic-icon peach">
+                    <i class="fa-solid fa-book-open"></i>
+                </div>
+
+                <div>
+                    <h3>Verbal Ability</h3>
+                    <p>English & grammar</p>
+                </div>
+
+                <span class="topic-count">4</span>
+
+            </button>
+
+
+            <button class="topic-card" data-topic="data">
+
+                <div class="topic-icon yellow">
+                    <i class="fa-solid fa-chart-simple"></i>
+                </div>
+
+                <div>
+                    <h3>Data Interpretation</h3>
+                    <p>Charts & tables</p>
+                </div>
+
+                <span class="topic-count">3</span>
+
+            </button>
+
+
+            <button class="topic-card" data-topic="probability">
+
+                <div class="topic-icon pink">
+                    <i class="fa-solid fa-dice"></i>
+                </div>
+
+                <div>
+                    <h3>Probability</h3>
+                    <p>Probability basics</p>
+                </div>
+
+                <span class="topic-count">3</span>
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- =================================================
+         PRACTICE AREA
+    ================================================== -->
+
+    <section class="practice-section">
+
+        <div class="practice-layout">
+
+            <!-- LEFT SIDE -->
+
+            <aside class="practice-sidebar">
+
+                <div class="sidebar-card">
+
+                    <div class="sidebar-title">
+                        <h3>Practice Settings</h3>
+                        <i class="fa-solid fa-sliders"></i>
+                    </div>
+
+
+                    <div class="setting-group">
+
+                        <label>Difficulty</label>
+
+                        <div class="difficulty-buttons">
+
+                            <button
+                                class="difficulty-btn active"
+                                data-difficulty="all">
+                                All
+                            </button>
+
+                            <button
+                                class="difficulty-btn"
+                                data-difficulty="easy">
+                                Easy
+                            </button>
+
+                            <button
+                                class="difficulty-btn"
+                                data-difficulty="medium">
+                                Medium
+                            </button>
+
+                            <button
+                                class="difficulty-btn"
+                                data-difficulty="hard">
+                                Hard
+                            </button>
+
+                        </div>
+
+                    </div>
+
+
+                    <div class="progress-box">
+
+                        <div class="progress-heading">
+                            <span>Your Progress</span>
+                            <strong id="progressPercent">0%</strong>
+                        </div>
+
+                        <div class="progress-bar">
+                            <div
+                                class="progress-fill"
+                                id="progressFill">
+                            </div>
+                        </div>
+
+                        <p>
+                            <span id="solvedCount">0</span>
+                            questions solved
+                        </p>
+
+                    </div>
+
+                </div>
+
+
+                <div class="tip-card">
+
+                    <div class="tip-icon">
+                        <i class="fa-solid fa-lightbulb"></i>
+                    </div>
+
+                    <div>
+                        <h3>Placement Tip</h3>
+
+                        <p>
+                            Don't just memorize formulas. Understand the
+                            shortcut and practice solving under time pressure.
+                        </p>
+                    </div>
+
+                </div>
+
+            </aside>
+
+
+            <!-- QUESTION AREA -->
+
+            <div class="question-area">
+
+                <div class="question-topbar">
+
+                    <div>
+
+                        <span class="question-topic" id="questionTopic">
+                            Quantitative
+                        </span>
+
+                        <span class="question-number" id="questionNumber">
+                            Question 1
+                        </span>
+
+                    </div>
+
+                    <span
+                        class="difficulty-badge easy"
+                        id="difficultyBadge">
+                        Easy
+                    </span>
+
+                </div>
+
+
+                <div class="question-card">
+
+                    <div class="question-header">
+
+                        <span class="question-label">
+                            Aptitude Question
+                        </span>
+
+                        <div class="question-progress">
+                            <span id="currentProgress">1</span>
+                            /
+                            <span id="totalProgress">24</span>
+                        </div>
+
+                    </div>
+
+
+                    <h2 id="questionText">
+                        Loading question...
+                    </h2>
+
+
+                    <div
+                        class="options"
+                        id="optionsContainer">
+                    </div>
+
+
+                    <div
+                        class="answer-message"
+                        id="answerMessage">
+                    </div>
+
+
+                    <div class="question-footer">
+
+                        <span class="keyboard-hint">
+                            <i class="fa-regular fa-clock"></i>
+                            Think carefully before answering
+                        </span>
+
+                        <button
+                            class="next-btn"
+                            id="nextBtn"
+                            disabled>
+                            Next Question
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <div class="score-card">
+
+                    <div class="score-icon">
+                        <i class="fa-solid fa-trophy"></i>
+                    </div>
+
+                    <div>
+                        <span>Your Current Score</span>
+
+                        <strong id="scoreDisplay">
+                            0 / 0
+                        </strong>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- =====================================================
+     LOGIN MODAL
+===================================================== -->
+
+<div class="modal-overlay" id="loginModal">
+
+    <div class="login-modal">
+
+        <button class="modal-close" id="closeLogin">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="modal-icon">
+            <i class="fa-solid fa-user-graduate"></i>
+        </div>
+
+        <h2>Student Login</h2>
+
+        <p>
+            Login to save your aptitude progress.
+        </p>
+
+        <form id="loginForm">
+
+            <div class="input-group">
+
+                <label for="studentName">
+                    Student Name
+                </label>
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your name"
+                    required>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label for="studentEmail">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="Enter your email"
+                    required>
+
+            </div>
+
+
+            <button class="modal-login-btn" type="submit">
+                Login
+            </button>
+
+        </form>
+
+        <p class="login-note">
+            Demo login — no account is required.
+        </p>
+
+    </div>
+
+</div>
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="site-footer">
+
+    <div class="footer-inner">
+
+        <div class="footer-brand">
+            <a href="index.html" class="footer-logo">
+                Lets<span>Prep</span>
+            </a>
+
+            <p>
+                Your simple companion for placement preparation.
+            </p>
+        </div>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="aptitude.html">Aptitude</a>
+            <a href="dsa.html">DSA</a>
+            <a href="companies.html">Companies</a>
+            <a href="resume.html">Resume</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 LetsPrep. Built for placement preparation.</p>
+    </div>
+
+</footer>
+
+
+<script src="aptitude.js"></script>
+
+</body>
+</html>

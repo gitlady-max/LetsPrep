@@ -1,0 +1,998 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard | LetsPrep</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link
+        href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+
+    <!-- Font Awesome -->
+    <link
+        rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    >
+
+    <!-- Dashboard CSS -->
+    <link rel="stylesheet" href="dashboard.css">
+</head>
+
+<body>
+
+<!-- =========================================================
+     NAVBAR
+========================================================= -->
+<header class="navbar">
+    <div class="nav-container">
+
+        <!-- Logo -->
+        <a href="index.html" class="logo">
+            <span class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </span>
+
+            <span>
+                Lets<span>Prep</span>
+            </span>
+        </a>
+
+
+        <!-- Navigation -->
+        <nav class="nav-menu" id="navMenu">
+
+            <a href="index.html" class="nav-link">
+                Home
+            </a>
+
+            <a href="dashboard.html" class="nav-link active">
+                Dashboard
+            </a>
+
+            <a href="aptitude.html" class="nav-link">
+                Aptitude Prep
+            </a>
+
+            <a href="dsa.html" class="nav-link">
+                DSA Sheet
+            </a>
+
+            <a href="companies.html" class="nav-link">
+                Company Resources
+            </a>
+
+            <a href="eligibility.html" class="nav-link">
+                Eligibility &amp; Criteria
+            </a>
+
+            <a href="resume.html" class="nav-link">
+                Resume Prep
+            </a>
+
+
+            <!-- Mobile Login -->
+            <button
+                class="login-btn mobile-login"
+                type="button"
+                onclick="openLogin()"
+            >
+                <i class="fa-solid fa-user"></i>
+                Student Login
+            </button>
+
+        </nav>
+
+
+        <!-- Desktop Login -->
+        <button
+            class="login-btn desktop-login"
+            type="button"
+            onclick="openLogin()"
+        >
+            <i class="fa-solid fa-user"></i>
+            Student Login
+        </button>
+
+
+        <!-- Mobile Menu -->
+        <button
+            class="menu-toggle"
+            id="menuToggle"
+            type="button"
+            aria-label="Open navigation menu"
+            aria-expanded="false"
+        >
+            <i class="fa-solid fa-bars"></i>
+        </button>
+
+    </div>
+</header>
+
+
+<!-- =========================================================
+     DASHBOARD
+========================================================= -->
+<main class="dashboard-page">
+
+    <div class="dashboard-container">
+
+
+        <!-- =====================================================
+             WELCOME
+        ====================================================== -->
+        <section class="welcome-section">
+
+            <div class="welcome-content">
+
+                <p class="small-heading">
+                    STUDENT DASHBOARD
+                </p>
+
+                <h1>
+                    Welcome back, <span>Student!</span> 👋
+                </h1>
+
+                <p class="welcome-text">
+                    Keep learning, keep practicing and get placement ready.
+                </p>
+
+            </div>
+
+
+            <div class="dashboard-date">
+
+                <i class="fa-regular fa-calendar"></i>
+
+                <span id="currentDate">
+                    Today
+                </span>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             STATS
+        ====================================================== -->
+        <section class="stats-grid">
+
+            <!-- Questions -->
+            <div class="stat-card stat-blue">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-circle-question"></i>
+                </div>
+
+                <div class="stat-content">
+
+                    <h3 id="questionsSolved">
+                        0
+                    </h3>
+
+                    <p>
+                        Questions Solved
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- DSA -->
+            <div class="stat-card stat-purple">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-code"></i>
+                </div>
+
+                <div class="stat-content">
+
+                    <h3 id="dsaSolved">
+                        0
+                    </h3>
+
+                    <p>
+                        DSA Problems
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Companies -->
+            <div class="stat-card stat-mint">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-building"></i>
+                </div>
+
+                <div class="stat-content">
+
+                    <h3>
+                        12
+                    </h3>
+
+                    <p>
+                        Companies
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <!-- Streak -->
+            <div class="stat-card stat-peach">
+
+                <div class="stat-icon">
+                    <i class="fa-solid fa-fire"></i>
+                </div>
+
+                <div class="stat-content">
+
+                    <h3 id="streak">
+                        0
+                    </h3>
+
+                    <p>
+                        Day Streak
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             QUICK PREPARATION
+        ====================================================== -->
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>
+                        Quick Preparation
+                    </h2>
+
+                    <p>
+                        Choose what you want to practice today.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="quick-grid">
+
+
+                <!-- Aptitude -->
+                <a
+                    href="aptitude.html"
+                    class="quick-card quick-blue"
+                >
+
+                    <div class="quick-icon">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+
+                    <div class="quick-content">
+
+                        <h3>
+                            Aptitude Practice
+                        </h3>
+
+                        <p>
+                            Practice quantitative, logical and verbal aptitude.
+                        </p>
+
+                        <span class="quick-link">
+                            Start Practice
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- DSA -->
+                <a
+                    href="dsa.html"
+                    class="quick-card quick-purple"
+                >
+
+                    <div class="quick-icon">
+                        <i class="fa-solid fa-laptop-code"></i>
+                    </div>
+
+                    <div class="quick-content">
+
+                        <h3>
+                            DSA Sheet
+                        </h3>
+
+                        <p>
+                            Improve your coding and problem-solving skills.
+                        </p>
+
+                        <span class="quick-link">
+                            Practice DSA
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- Company -->
+                <a
+                    href="companies.html"
+                    class="quick-card quick-mint"
+                >
+
+                    <div class="quick-icon">
+                        <i class="fa-solid fa-building-user"></i>
+                    </div>
+
+                    <div class="quick-content">
+
+                        <h3>
+                            Company Resources
+                        </h3>
+
+                        <p>
+                            Explore interview and DSA questions by company.
+                        </p>
+
+                        <span class="quick-link">
+                            Explore Companies
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </div>
+
+                </a>
+
+
+
+                <!-- Resume -->
+                <a
+                    href="resume.html"
+                    class="quick-card quick-peach"
+                >
+
+                    <div class="quick-icon">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </div>
+
+                    <div class="quick-content">
+
+                        <h3>
+                            Resume Prep
+                        </h3>
+
+                        <p>
+                            Build a clean and ATS-friendly resume.
+                        </p>
+
+                        <span class="quick-link">
+                            Improve Resume
+                            <i class="fa-solid fa-arrow-right"></i>
+                        </span>
+
+                    </div>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             PROGRESS
+        ====================================================== -->
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>
+                        Your Progress
+                    </h2>
+
+                    <p>
+                        Track your preparation journey.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="progress-grid">
+
+
+                <!-- Aptitude -->
+                <div class="progress-card">
+
+                    <div class="progress-top">
+
+                        <div class="progress-title">
+
+                            <div class="progress-icon aptitude-icon">
+                                <i class="fa-solid fa-calculator"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    Aptitude
+                                </h3>
+
+                                <p>
+                                    Practice questions
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <strong id="aptitudePercent">
+                            0%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-bar">
+
+                        <div
+                            class="progress-fill aptitude-progress"
+                            id="aptitudeProgress"
+                        ></div>
+
+                    </div>
+
+
+                    <div class="progress-bottom">
+
+                        <span id="aptitudeCompleted">
+                            0 completed
+                        </span>
+
+                        <a href="aptitude.html">
+                            Practice →
+                        </a>
+
+                    </div>
+
+                </div>
+
+
+
+                <!-- DSA -->
+                <div class="progress-card">
+
+                    <div class="progress-top">
+
+                        <div class="progress-title">
+
+                            <div class="progress-icon dsa-icon">
+                                <i class="fa-solid fa-code"></i>
+                            </div>
+
+                            <div>
+
+                                <h3>
+                                    DSA
+                                </h3>
+
+                                <p>
+                                    Coding problems
+                                </p>
+
+                            </div>
+
+                        </div>
+
+
+                        <strong id="dsaPercent">
+                            0%
+                        </strong>
+
+                    </div>
+
+
+                    <div class="progress-bar">
+
+                        <div
+                            class="progress-fill dsa-progress"
+                            id="dsaProgress"
+                        ></div>
+
+                    </div>
+
+
+                    <div class="progress-bottom">
+
+                        <span id="dsaCompleted">
+                            0 completed
+                        </span>
+
+                        <a href="dsa.html">
+                            Practice →
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             COMPANY PREPARATION
+        ====================================================== -->
+        <section class="section">
+
+            <div class="section-heading company-heading">
+
+                <div>
+
+                    <h2>
+                        Company Preparation
+                    </h2>
+
+                    <p>
+                        Prepare for your target companies.
+                    </p>
+
+                </div>
+
+
+                <a
+                    href="companies.html"
+                    class="view-all"
+                >
+                    View All
+                    <i class="fa-solid fa-arrow-right"></i>
+                </a>
+
+            </div>
+
+
+            <div class="company-grid">
+
+
+                <!-- TCS -->
+                <a
+                    href="companies.html"
+                    class="company-mini-card"
+                >
+
+                    <div class="company-logo tcs-logo">
+                        TCS
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            TCS
+                        </h3>
+
+                        <p>
+                            Service Based
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+
+
+                <!-- Infosys -->
+                <a
+                    href="companies.html"
+                    class="company-mini-card"
+                >
+
+                    <div class="company-logo infosys-logo">
+                        INFY
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Infosys
+                        </h3>
+
+                        <p>
+                            Service Based
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+
+
+                <!-- Amazon -->
+                <a
+                    href="companies.html"
+                    class="company-mini-card"
+                >
+
+                    <div class="company-logo amazon-logo">
+                        A
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Amazon
+                        </h3>
+
+                        <p>
+                            Product Based
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+
+
+                <!-- Microsoft -->
+                <a
+                    href="companies.html"
+                    class="company-mini-card"
+                >
+
+                    <div class="company-logo microsoft-logo">
+                        MS
+                    </div>
+
+                    <div>
+
+                        <h3>
+                            Microsoft
+                        </h3>
+
+                        <p>
+                            Product Based
+                        </p>
+
+                    </div>
+
+                    <i class="fa-solid fa-chevron-right"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+
+
+        <!-- =====================================================
+             RECENT ACTIVITY
+        ====================================================== -->
+        <section class="section">
+
+            <div class="section-heading">
+
+                <div>
+
+                    <h2>
+                        Recent Activity
+                    </h2>
+
+                    <p>
+                        Your latest preparation activity.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="activity-card">
+
+
+                <!-- Aptitude -->
+                <div class="activity-item">
+
+                    <div class="activity-icon blue-activity">
+                        <i class="fa-solid fa-brain"></i>
+                    </div>
+
+                    <div class="activity-info">
+
+                        <h3>
+                            Aptitude Practice
+                        </h3>
+
+                        <p>
+                            Start solving aptitude questions
+                        </p>
+
+                    </div>
+
+                    <a
+                        href="aptitude.html"
+                        class="activity-action"
+                    >
+                        Practice
+                    </a>
+
+                </div>
+
+
+
+                <!-- DSA -->
+                <div class="activity-item">
+
+                    <div class="activity-icon purple-activity">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+
+                    <div class="activity-info">
+
+                        <h3>
+                            DSA Practice
+                        </h3>
+
+                        <p>
+                            Continue solving coding problems
+                        </p>
+
+                    </div>
+
+                    <a
+                        href="dsa.html"
+                        class="activity-action"
+                    >
+                        Practice
+                    </a>
+
+                </div>
+
+
+
+                <!-- Resume -->
+                <div class="activity-item">
+
+                    <div class="activity-icon mint-activity">
+                        <i class="fa-solid fa-file-lines"></i>
+                    </div>
+
+                    <div class="activity-info">
+
+                        <h3>
+                            Resume Preparation
+                        </h3>
+
+                        <p>
+                            Check ATS-friendly resume formats
+                        </p>
+
+                    </div>
+
+                    <a
+                        href="resume.html"
+                        class="activity-action"
+                    >
+                        View
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+</main>
+
+
+
+<!-- =========================================================
+     FOOTER
+========================================================= -->
+<footer class="dashboard-footer">
+
+    <div class="footer-content">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo">
+
+                <span class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </span>
+
+                <span>
+                    Lets<span>Prep</span>
+                </span>
+
+            </a>
+
+            <p>
+                Your simple companion for placement preparation.
+            </p>
+
+        </div>
+
+
+        <p class="copyright">
+            © 2026 LetsPrep. All rights reserved.
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<!-- =========================================================
+     LOGIN MODAL
+========================================================= -->
+<div
+    class="modal-overlay"
+    id="loginModal"
+    aria-hidden="true"
+>
+
+    <div
+        class="login-modal"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="loginTitle"
+    >
+
+        <button
+            class="close-modal"
+            type="button"
+            onclick="closeLogin()"
+            aria-label="Close login"
+        >
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+
+        <div class="login-icon">
+            <i class="fa-solid fa-graduation-cap"></i>
+        </div>
+
+
+        <h2 id="loginTitle">
+            Student Login
+        </h2>
+
+        <p>
+            Login to continue your placement preparation.
+        </p>
+
+
+        <form id="loginForm">
+
+            <!-- Email -->
+            <div class="input-group">
+
+                <label for="loginEmail">
+                    Email Address
+                </label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-regular fa-envelope"></i>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Enter your email"
+                        autocomplete="email"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <!-- Password -->
+            <div class="input-group">
+
+                <label for="loginPassword">
+                    Password
+                </label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password"
+                        autocomplete="current-password"
+                        required
+                    >
+
+                    <button
+                        type="button"
+                        class="password-toggle"
+                        id="togglePassword"
+                        aria-label="Show password"
+                    >
+                        <i class="fa-regular fa-eye"></i>
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Submit -->
+            <button
+                type="submit"
+                class="login-submit"
+            >
+                Login
+            </button>
+
+
+            <p
+                id="loginMessage"
+                class="login-message"
+                aria-live="polite"
+            ></p>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<!-- =========================================================
+     JAVASCRIPT
+========================================================= -->
+<script src="dashboard.js"></script>
+
+</body>
+</html>

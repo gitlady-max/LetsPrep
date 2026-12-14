@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+
+    <title>Company Resources | LetsPrep</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+        href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+        href="https://fonts.gstatic.com"
+        crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600&family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Company Resources CSS -->
+    <link rel="stylesheet"
+        href="companies.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         NAVBAR
+         ===================================================== -->
+
+    <!-- =====================================================
+     NAVIGATION BAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+        <!-- LOGO -->
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </span>
+
+            <span>
+                Lets<span>Prep</span>
+            </span>
+
+        </a>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="nav-menu" id="navMenu">
+
+            <a href="index.html"
+               class="nav-link">
+                Home
+            </a>
+
+            <a href="dashboard.html"
+               class="nav-link">
+                Dashboard
+            </a>
+
+            <a href="aptitude.html"
+               class="nav-link">
+                Aptitude Prep
+            </a>
+
+            <a href="dsa.html"
+               class="nav-link">
+                DSA Sheet
+            </a>
+
+            <a href="companies.html"
+               class="nav-link">
+                Company Resources
+            </a>
+
+            <a href="eligibility.html"
+               class="nav-link">
+                Eligibility &amp; Criteria
+            </a>
+
+            <a href="resume.html"
+               class="nav-link">
+                Resume Prep
+            </a>
+
+
+            <!-- MOBILE LOGIN -->
+
+            <button class="login-btn mobile-login"
+                    onclick="openLogin()">
+
+                <i class="fa-solid fa-user"></i>
+
+                Student Login
+
+            </button>
+
+        </nav>
+
+
+        <!-- DESKTOP LOGIN -->
+
+        <button class="login-btn desktop-login"
+                onclick="openLogin()">
+
+            <i class="fa-solid fa-user"></i>
+
+            Student Login
+
+        </button>
+
+
+        <!-- MOBILE MENU -->
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+    </div>
+
+</header>
+
+
+    <!-- =====================================================
+         HERO
+         ===================================================== -->
+
+    <section class="resources-hero">
+
+        <div class="hero-badge">
+            <i class="fa-solid fa-building"></i>
+            &nbsp; Placement Resources
+        </div>
+
+        <h1>
+            Prepare for your
+            <span>dream company.</span>
+        </h1>
+
+        <p>
+            Practice interview questions and coding problems
+            prepared company-wise for your placement preparation.
+        </p>
+
+
+        <!-- Stats -->
+
+        <div class="hero-stats">
+
+            <div class="hero-stat">
+
+                <strong>12</strong>
+
+                <span>Companies</span>
+
+            </div>
+
+
+            <div class="hero-stat">
+
+                <strong>240</strong>
+
+                <span>Interview Questions</span>
+
+            </div>
+
+
+            <div class="hero-stat">
+
+                <strong>240</strong>
+
+                <span>Coding Questions</span>
+
+            </div>
+
+
+            <div class="hero-stat">
+
+                <strong>480+</strong>
+
+                <span>Total Problems</span>
+
+            </div>
+
+        </div>
+
+
+        <!-- Search -->
+
+        <div class="resource-search">
+
+            <i class="fa-solid fa-magnifying-glass"></i>
+
+            <input
+                type="text"
+                id="searchInput"
+                placeholder="Search a company, question or topic..."
+                aria-label="Search company resources">
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         MAIN CONTENT
+         ===================================================== -->
+
+    <div class="resources-layout">
+
+
+        <!-- =================================================
+             SIDEBAR
+             ================================================= -->
+
+        <aside class="sidebar"
+            id="sidebar">
+
+
+            <!-- Company Type -->
+
+            <p class="sidebar-label">
+                Company Type
+            </p>
+
+
+            <div class="type-toggle"
+                id="companyTypeToggle"
+                role="group"
+                aria-label="Filter by company type">
+
+                <button
+                    class="type-btn is-active"
+                    data-ctype="all"
+                    type="button">
+
+                    All Companies
+
+                </button>
+
+
+                <button
+                    class="type-btn"
+                    data-ctype="product"
+                    type="button">
+
+                    Product-based
+
+                </button>
+
+
+                <button
+                    class="type-btn"
+                    data-ctype="service"
+                    type="button">
+
+                    Service-based
+
+                </button>
+
+            </div>
+
+
+            <!-- Companies -->
+
+            <p class="sidebar-label sidebar-label-spaced">
+                Companies
+            </p>
+
+
+            <nav
+                class="company-nav"
+                id="companyNav">
+
+                <!-- Generated by companies.js -->
+
+            </nav>
+
+
+            <!-- Question Type -->
+
+            <p class="sidebar-label sidebar-label-spaced">
+                Show
+            </p>
+
+
+            <div
+                class="type-toggle"
+                id="qTypeToggle"
+                role="group"
+                aria-label="Filter by question type">
+
+                <button
+                    class="type-btn is-active"
+                    data-type="all"
+                    type="button">
+
+                    Everything
+
+                </button>
+
+
+                <button
+                    class="type-btn"
+                    data-type="interview"
+                    type="button">
+
+                    Interview Only
+
+                </button>
+
+
+                <button
+                    class="type-btn"
+                    data-type="coding"
+                    type="button">
+
+                    Coding Only
+
+                </button>
+
+            </div>
+
+
+            <!-- Sidebar Note -->
+
+            <div class="sidebar-note">
+
+                <p>
+                    <strong>
+                        How to use this page
+                    </strong>
+                </p>
+
+                <p>
+                    Choose a company and first practice
+                    the interview questions. Then solve
+                    the coding problems from easy to hard.
+                </p>
+
+            </div>
+
+        </aside>
+
+
+        <!-- =================================================
+             CONTENT
+             ================================================= -->
+
+        <main
+            class="content"
+            id="content">
+
+            <!-- Generated by companies.js -->
+
+        </main>
+
+    </div>
+
+
+    <!-- =====================================================
+         FOOTER
+         ===================================================== -->
+
+    <footer class="site-footer">
+
+        <p>
+            LetsPrep provides practice resources based on
+            commonly asked placement patterns. Actual
+            interview rounds may vary by company, role,
+            location and hiring cycle.
+        </p>
+
+    </footer>
+
+
+    <!-- =====================================================
+         LOGIN MODAL
+         ===================================================== -->
+
+    <div
+        class="login-modal"
+        id="loginModal"
+        aria-hidden="true">
+
+        <div class="login-modal-content">
+
+            <button
+                class="close-login"
+                id="closeLogin"
+                type="button"
+                aria-label="Close login">
+
+                <i class="fa-solid fa-xmark"></i>
+
+            </button>
+
+
+            <h2>
+                Student Login
+            </h2>
+
+            <p>
+                Login to save your LetsPrep progress.
+            </p>
+
+
+            <form
+                class="login-form"
+                id="loginForm">
+
+                <label for="studentName">
+                    Student Name
+                </label>
+
+                <input
+                    type="text"
+                    id="studentName"
+                    placeholder="Enter your name"
+                    required>
+
+
+                <label for="studentEmail">
+                    Email Address
+                </label>
+
+                <input
+                    type="email"
+                    id="studentEmail"
+                    placeholder="Enter your email"
+                    required>
+
+
+                <button
+                    type="submit"
+                    class="login-submit">
+
+                    Login to LetsPrep
+
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+
+    <!-- JavaScript -->
+    <script src="companies.js"></script>
+
+</body>
+
+</html>

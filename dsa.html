@@ -1,0 +1,874 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DSA Sheet | LetsPrep</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Main Website CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- DSA Page CSS -->
+    <link rel="stylesheet" href="dsa.css">
+</head>
+
+<body>
+
+<!-- ================= NAVBAR ================= -->
+
+<!-- =====================================================
+     NAVIGATION BAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+        <!-- LOGO -->
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </span>
+
+            <span>
+                Lets<span>Prep</span>
+            </span>
+
+        </a>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="nav-menu" id="navMenu">
+
+            <a href="index.html"
+               class="nav-link">
+                Home
+            </a>
+
+            <a href="dashboard.html"
+               class="nav-link">
+                Dashboard
+            </a>
+
+            <a href="aptitude.html"
+               class="nav-link">
+                Aptitude Prep
+            </a>
+
+            <a href="dsa.html"
+               class="nav-link">
+                DSA Sheet
+            </a>
+
+            <a href="companies.html"
+               class="nav-link">
+                Company Resources
+            </a>
+
+            <a href="eligibility.html"
+               class="nav-link">
+                Eligibility &amp; Criteria
+            </a>
+
+            <a href="resume.html"
+               class="nav-link">
+                Resume Prep
+            </a>
+
+
+            <!-- MOBILE LOGIN -->
+
+            <button class="login-btn mobile-login"
+                    onclick="openLogin()">
+
+                <i class="fa-solid fa-user"></i>
+
+                Student Login
+
+            </button>
+
+        </nav>
+
+
+        <!-- DESKTOP LOGIN -->
+
+        <button class="login-btn desktop-login"
+                onclick="openLogin()">
+
+            <i class="fa-solid fa-user"></i>
+
+            Student Login
+
+        </button>
+
+
+        <!-- MOBILE MENU -->
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+    </div>
+
+</header>
+
+<!-- ================= PAGE HERO ================= -->
+
+<section class="dsa-hero">
+
+    <div class="dsa-hero-content">
+
+        <div class="hero-badge">
+            <i class="fa-solid fa-laptop-code"></i>
+            Placement DSA Practice
+        </div>
+
+        <h1>
+            Master DSA.
+            <span>Crack Your Dream Company.</span>
+        </h1>
+
+        <p>
+            Practice company-wise Data Structures & Algorithms questions
+            based on topics and difficulty levels.
+        </p>
+
+        <div class="hero-points">
+
+            <div>
+                <i class="fa-solid fa-building"></i>
+                12 Companies
+            </div>
+
+            <div>
+                <i class="fa-solid fa-layer-group"></i>
+                10+ Topics
+            </div>
+
+            <div>
+                <i class="fa-solid fa-signal"></i>
+                3 Difficulty Levels
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= MAIN CONTENT ================= -->
+
+<main class="dsa-container">
+
+
+    <!-- ================= STATISTICS ================= -->
+
+    <section class="dsa-stats">
+
+        <div class="dsa-stat-card lavender-card">
+
+            <div class="dsa-stat-icon">
+                <i class="fa-solid fa-building"></i>
+            </div>
+
+            <div>
+                <h3>12</h3>
+                <p>Companies</p>
+            </div>
+
+        </div>
+
+
+        <div class="dsa-stat-card blue-card">
+
+            <div class="dsa-stat-icon">
+                <i class="fa-solid fa-code"></i>
+            </div>
+
+            <div>
+                <h3>240+</h3>
+                <p>Practice Questions</p>
+            </div>
+
+        </div>
+
+
+        <div class="dsa-stat-card mint-card">
+
+            <div class="dsa-stat-icon">
+                <i class="fa-solid fa-layer-group"></i>
+            </div>
+
+            <div>
+                <h3>10+</h3>
+                <p>DSA Topics</p>
+            </div>
+
+        </div>
+
+
+        <div class="dsa-stat-card peach-card">
+
+            <div class="dsa-stat-icon">
+                <i class="fa-solid fa-check"></i>
+            </div>
+
+            <div>
+                <h3 id="solvedCount">0</h3>
+                <p>Solved</p>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= COMPANY SELECTOR ================= -->
+
+    <section class="company-selector-section">
+
+        <div class="section-heading">
+
+            <div>
+                <span class="small-label">STEP 01</span>
+
+                <h2>
+                    Select Your Target Company
+                </h2>
+
+                <p>
+                    Choose a company to practice questions commonly relevant
+                    to its placement preparation.
+                </p>
+            </div>
+
+        </div>
+
+
+        <div class="company-tabs">
+
+            <button class="company-tab active"
+                    data-company="All">
+                <i class="fa-solid fa-graduation-cap"></i>
+                All Companies
+            </button>
+
+            <button class="company-tab"
+                    data-company="TCS">
+                TCS
+            </button>
+
+            <button class="company-tab"
+                    data-company="Infosys">
+                Infosys
+            </button>
+
+            <button class="company-tab"
+                    data-company="Wipro">
+                Wipro
+            </button>
+
+            <button class="company-tab"
+                    data-company="Accenture">
+                Accenture
+            </button>
+
+            <button class="company-tab"
+                    data-company="Cognizant">
+                Cognizant
+            </button>
+
+            <button class="company-tab"
+                    data-company="Capgemini">
+                Capgemini
+            </button>
+
+            <button class="company-tab"
+                    data-company="Amazon">
+                Amazon
+            </button>
+
+            <button class="company-tab"
+                    data-company="Microsoft">
+                Microsoft
+            </button>
+
+            <button class="company-tab"
+                    data-company="Google">
+                Google
+            </button>
+
+            <button class="company-tab"
+                    data-company="Adobe">
+                Adobe
+            </button>
+
+            <button class="company-tab"
+                    data-company="Oracle">
+                Oracle
+            </button>
+
+            <button class="company-tab"
+                    data-company="Salesforce">
+                Salesforce
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= FILTER AREA ================= -->
+
+    <section class="dsa-filter-section">
+
+        <div class="filter-top">
+
+            <div>
+
+                <span class="small-label">
+                    STEP 02
+                </span>
+
+                <h2>
+                    Filter DSA Questions
+                </h2>
+
+            </div>
+
+            <div class="question-result">
+                Showing
+                <strong id="questionCount">0</strong>
+                questions
+            </div>
+
+        </div>
+
+
+        <div class="filters">
+
+            <!-- Search -->
+
+            <div class="search-box">
+
+                <i class="fa-solid fa-magnifying-glass"></i>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search questions..."
+                >
+
+            </div>
+
+
+            <!-- Topic -->
+
+            <div class="filter-control">
+
+                <label for="topicFilter">
+                    Topic
+                </label>
+
+                <select id="topicFilter">
+
+                    <option value="All">
+                        All Topics
+                    </option>
+
+                    <option value="Arrays">
+                        Arrays
+                    </option>
+
+                    <option value="Strings">
+                        Strings
+                    </option>
+
+                    <option value="Linked List">
+                        Linked List
+                    </option>
+
+                    <option value="Stack">
+                        Stack
+                    </option>
+
+                    <option value="Queue">
+                        Queue
+                    </option>
+
+                    <option value="Searching">
+                        Searching
+                    </option>
+
+                    <option value="Sorting">
+                        Sorting
+                    </option>
+
+                    <option value="Trees">
+                        Trees
+                    </option>
+
+                    <option value="Graphs">
+                        Graphs
+                    </option>
+
+                    <option value="Recursion">
+                        Recursion
+                    </option>
+
+                    <option value="Dynamic Programming">
+                        Dynamic Programming
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Level -->
+
+            <div class="filter-control">
+
+                <label for="levelFilter">
+                    Difficulty
+                </label>
+
+                <select id="levelFilter">
+
+                    <option value="All">
+                        All Levels
+                    </option>
+
+                    <option value="Easy">
+                        Easy
+                    </option>
+
+                    <option value="Medium">
+                        Medium
+                    </option>
+
+                    <option value="Hard">
+                        Hard
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- Reset -->
+
+            <button class="reset-btn" id="resetFilters">
+
+                <i class="fa-solid fa-rotate-left"></i>
+
+                Reset
+
+            </button>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= PROGRESS BAR ================= -->
+
+    <section class="dsa-progress">
+
+        <div class="progress-header">
+
+            <div>
+
+                <h3>
+                    Your DSA Progress
+                </h3>
+
+                <p>
+                    Keep solving questions to improve your preparation.
+                </p>
+
+            </div>
+
+            <strong id="progressPercentage">
+                0%
+            </strong>
+
+        </div>
+
+        <div class="progress-track">
+
+            <div class="progress-fill"
+                 id="progressFill">
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- ================= QUESTIONS ================= -->
+
+    <section class="questions-section">
+
+        <div class="questions-header">
+
+            <div>
+
+                <span class="small-label">
+                    STEP 03
+                </span>
+
+                <h2>
+                    Practice Questions
+                </h2>
+
+            </div>
+
+            <div class="view-options">
+
+                <button class="view-btn active"
+                        id="gridView">
+                    <i class="fa-solid fa-grip"></i>
+                </button>
+
+                <button class="view-btn"
+                        id="listView">
+                    <i class="fa-solid fa-list"></i>
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div id="questionsContainer"
+             class="questions-grid">
+        </div>
+
+
+        <!-- No Results -->
+
+        <div id="noResults"
+             class="no-results hidden">
+
+            <div class="no-result-icon">
+                <i class="fa-solid fa-magnifying-glass"></i>
+            </div>
+
+            <h3>
+                No questions found
+            </h3>
+
+            <p>
+                Try changing your company, topic, difficulty or search term.
+            </p>
+
+            <button class="primary-btn"
+                    onclick="resetAllFilters()">
+                Reset Filters
+            </button>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<!-- ================= PRACTICE MODAL ================= -->
+
+<div class="practice-modal"
+     id="practiceModal">
+
+    <div class="practice-overlay"
+         onclick="closePracticeModal()">
+    </div>
+
+    <div class="practice-content">
+
+        <button class="modal-close"
+                onclick="closePracticeModal()">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+        <div class="modal-top">
+
+            <span class="question-number"
+                  id="modalNumber">
+                Question 01
+            </span>
+
+            <span class="level-badge"
+                  id="modalLevel">
+                Easy
+            </span>
+
+        </div>
+
+
+        <div class="modal-company"
+             id="modalCompany">
+            TCS
+        </div>
+
+
+        <h2 id="modalQuestion">
+            Question goes here
+        </h2>
+
+
+        <div class="modal-info">
+
+            <span>
+                <i class="fa-solid fa-layer-group"></i>
+                <strong id="modalTopic">
+                    Arrays
+                </strong>
+            </span>
+
+            <span>
+                <i class="fa-solid fa-clock"></i>
+                <strong id="modalTime">
+                    20 mins
+                </strong>
+            </span>
+
+        </div>
+
+
+        <div class="problem-box">
+
+            <h4>
+                How to approach
+            </h4>
+
+            <p id="modalDescription">
+                Think about the constraints first. Identify the most
+                suitable data structure and optimize the time complexity.
+            </p>
+
+        </div>
+
+
+        <div class="complexity-box">
+
+            <div>
+                <span>
+                    Time Complexity
+                </span>
+
+                <strong id="modalTimeComplexity">
+                    O(n)
+                </strong>
+            </div>
+
+            <div>
+                <span>
+                    Space Complexity
+                </span>
+
+                <strong id="modalSpaceComplexity">
+                    O(1)
+                </strong>
+            </div>
+
+        </div>
+
+
+        <div class="modal-actions">
+
+            <button class="secondary-btn"
+                    onclick="closePracticeModal()">
+
+                Close
+
+            </button>
+
+            <button class="solve-btn"
+                    id="modalSolveBtn">
+
+                <i class="fa-solid fa-check"></i>
+
+                Mark as Solved
+
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+
+
+<!-- ================= LOGIN MODAL ================= -->
+
+<div class="login-modal"
+     id="loginModal">
+
+    <div class="login-overlay"
+         onclick="closeLogin()">
+    </div>
+
+    <div class="login-box">
+
+        <button class="modal-close"
+                onclick="closeLogin()">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+        <div class="login-icon">
+            <i class="fa-solid fa-user-graduate"></i>
+        </div>
+
+        <h2>
+            Student Login
+        </h2>
+
+        <p>
+            Login to save your preparation progress.
+        </p>
+
+        <form id="loginForm">
+
+            <div class="input-group">
+
+                <label>
+                    Email Address
+                </label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input
+                        type="email"
+                        id="loginEmail"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Password
+                </label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input
+                        type="password"
+                        id="loginPassword"
+                        placeholder="Enter your password"
+                        required
+                    >
+
+                    <button type="button"
+                            id="togglePassword">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <button type="submit"
+                    class="login-submit">
+
+                Login
+
+            </button>
+
+            <p class="login-message"
+               id="loginMessage">
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-code"></i>
+                </span>
+                Lets<span>Prep</span>
+            </a>
+
+            <p>
+                Your all-in-one placement preparation platform.
+            </p>
+
+        </div>
+
+        <div class="footer-links">
+
+            <a href="index.html">Home</a>
+            <a href="dashboard.html">Dashboard</a>
+            <a href="aptitude.html">Aptitude</a>
+            <a href="dsa.html">DSA</a>
+            <a href="companies.html">Companies</a>
+            <a href="resume.html">Resume</a>
+
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 LetsPrep. Built for students.
+        </p>
+
+    </div>
+
+</footer>
+
+
+<script src="dsa.js"></script>
+
+</body>
+</html>

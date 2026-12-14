@@ -1,0 +1,1279 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Resume Prep | LetsPrep</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect"
+          href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+          href="https://fonts.gstatic.com"
+          crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+          href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+
+    <!-- Existing LetsPrep CSS -->
+    <link rel="stylesheet"
+          href="style.css">
+
+    <!-- Resume Page CSS -->
+    <link rel="stylesheet"
+          href="resume.css">
+
+</head>
+
+
+<body>
+
+
+<!-- =====================================================
+     NAVBAR
+===================================================== -->
+
+<!-- =====================================================
+     NAVIGATION BAR
+===================================================== -->
+
+<header class="navbar">
+
+    <div class="nav-container">
+
+        <!-- LOGO -->
+
+        <a href="index.html" class="logo">
+
+            <span class="logo-icon">
+                <i class="fa-solid fa-graduation-cap"></i>
+            </span>
+
+            <span>
+                Lets<span>Prep</span>
+            </span>
+
+        </a>
+
+
+        <!-- NAVIGATION -->
+
+        <nav class="nav-menu" id="navMenu">
+
+            <a href="index.html"
+               class="nav-link">
+                Home
+            </a>
+
+            <a href="dashboard.html"
+               class="nav-link">
+                Dashboard
+            </a>
+
+            <a href="aptitude.html"
+               class="nav-link">
+                Aptitude Prep
+            </a>
+
+            <a href="dsa.html"
+               class="nav-link">
+                DSA Sheet
+            </a>
+
+            <a href="companies.html"
+               class="nav-link">
+                Company Resources
+            </a>
+
+            <a href="eligibility.html"
+               class="nav-link">
+                Eligibility &amp; Criteria
+            </a>
+
+            <a href="resume.html"
+               class="nav-link">
+                Resume Prep
+            </a>
+
+
+            <!-- MOBILE LOGIN -->
+
+            <button class="login-btn mobile-login"
+                    onclick="openLogin()">
+
+                <i class="fa-solid fa-user"></i>
+
+                Student Login
+
+            </button>
+
+        </nav>
+
+
+        <!-- DESKTOP LOGIN -->
+
+        <button class="login-btn desktop-login"
+                onclick="openLogin()">
+
+            <i class="fa-solid fa-user"></i>
+
+            Student Login
+
+        </button>
+
+
+        <!-- MOBILE MENU -->
+
+        <button class="menu-toggle"
+                id="menuToggle"
+                aria-label="Open navigation menu">
+
+            <i class="fa-solid fa-bars"></i>
+
+        </button>
+
+
+    </div>
+
+</header>
+
+<!-- =====================================================
+     HERO
+===================================================== -->
+
+<section class="resume-hero">
+
+    <div class="resume-hero-container">
+
+        <div class="resume-hero-content">
+
+            <div class="resume-badge">
+
+                <i class="fa-solid fa-file-lines"></i>
+
+                Resume Preparation
+
+            </div>
+
+
+            <h1>
+
+                Build an
+                <span>ATS-Friendly Resume</span>
+                That Gets Noticed.
+
+            </h1>
+
+
+            <p>
+
+                Create a clean, professional and
+                placement-ready resume using formats
+                designed for service-based and
+                product-based companies.
+
+            </p>
+
+
+            <div class="resume-hero-buttons">
+
+                <a href="#formats"
+                   class="resume-primary-btn">
+
+                    <i class="fa-solid fa-file-lines"></i>
+
+                    Explore Formats
+
+                </a>
+
+
+                <a href="#ats"
+                   class="resume-secondary-btn">
+
+                    <i class="fa-solid fa-robot"></i>
+
+                    Learn ATS
+
+                </a>
+
+            </div>
+
+        </div>
+
+
+        <!-- Resume Visual -->
+
+        <div class="resume-visual">
+
+            <div class="floating-card card-one">
+
+                <i class="fa-solid fa-check"></i>
+
+                ATS Friendly
+
+            </div>
+
+
+            <div class="resume-paper">
+
+                <div class="paper-header">
+
+                    <div class="paper-name">
+                        YOUR NAME
+                    </div>
+
+                    <div class="paper-role">
+                        COMPUTER ENGINEERING STUDENT
+                    </div>
+
+                    <div class="paper-contact">
+                        Email • Phone • LinkedIn • GitHub
+                    </div>
+
+                </div>
+
+
+                <div class="paper-line"></div>
+
+
+                <div class="paper-section">
+
+                    <strong>EDUCATION</strong>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+
+                <div class="paper-section">
+
+                    <strong>SKILLS</strong>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+
+                <div class="paper-section">
+
+                    <strong>PROJECTS</strong>
+
+                    <span></span>
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+
+                <div class="paper-section">
+
+                    <strong>EXPERIENCE</strong>
+
+                    <span></span>
+                    <span></span>
+
+                </div>
+
+            </div>
+
+
+            <div class="floating-card card-two">
+
+                <i class="fa-solid fa-chart-line"></i>
+
+                Recruiter Ready
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     ATS SECTION
+===================================================== -->
+
+<section class="ats-section"
+         id="ats">
+
+    <div class="page-container">
+
+        <div class="section-heading-center">
+
+            <span class="section-label">
+                ATS GUIDE
+            </span>
+
+            <h2>
+                What Makes a Resume ATS-Friendly?
+            </h2>
+
+            <p>
+                Applicant Tracking Systems scan resumes
+                before recruiters review them. Keep your
+                resume simple, readable and keyword-focused.
+            </p>
+
+        </div>
+
+
+        <div class="ats-grid">
+
+
+            <div class="ats-card">
+
+                <div class="ats-icon lavender">
+
+                    <i class="fa-solid fa-font"></i>
+
+                </div>
+
+                <h3>
+                    Standard Fonts
+                </h3>
+
+                <p>
+                    Use clean fonts such as Arial,
+                    Calibri or Times New Roman.
+                </p>
+
+                <span class="ats-tip">
+                    ✓ ATS Safe
+                </span>
+
+            </div>
+
+
+            <div class="ats-card">
+
+                <div class="ats-icon blue">
+
+                    <i class="fa-solid fa-key"></i>
+
+                </div>
+
+                <h3>
+                    Relevant Keywords
+                </h3>
+
+                <p>
+                    Match technical and job-related
+                    keywords from the job description.
+                </p>
+
+                <span class="ats-tip">
+                    ✓ Important
+                </span>
+
+            </div>
+
+
+            <div class="ats-card">
+
+                <div class="ats-icon mint">
+
+                    <i class="fa-solid fa-table-columns"></i>
+
+                </div>
+
+                <h3>
+                    Simple Layout
+                </h3>
+
+                <p>
+                    Avoid complicated tables, graphics,
+                    text boxes and unnecessary columns.
+                </p>
+
+                <span class="ats-tip">
+                    ✓ Recommended
+                </span>
+
+            </div>
+
+
+            <div class="ats-card">
+
+                <div class="ats-icon peach">
+
+                    <i class="fa-solid fa-list-check"></i>
+
+                </div>
+
+                <h3>
+                    Strong Bullet Points
+                </h3>
+
+                <p>
+                    Start bullets with action verbs and
+                    show measurable results wherever possible.
+                </p>
+
+                <span class="ats-tip">
+                    ✓ Recruiter Friendly
+                </span>
+
+            </div>
+
+        </div>
+
+
+        <!-- ATS Checklist -->
+
+        <div class="ats-checklist">
+
+            <div class="checklist-content">
+
+                <span class="section-label">
+                    QUICK CHECK
+                </span>
+
+                <h3>
+                    Before submitting your resume
+                </h3>
+
+                <p>
+                    Use this checklist to make your resume
+                    more placement-ready.
+                </p>
+
+            </div>
+
+
+            <div class="checklist-items">
+
+                <label class="check-item">
+
+                    <input type="checkbox">
+
+                    <span>
+                        Resume is 1 page for a fresher
+                    </span>
+
+                </label>
+
+
+                <label class="check-item">
+
+                    <input type="checkbox">
+
+                    <span>
+                        Contact information is clearly visible
+                    </span>
+
+                </label>
+
+
+                <label class="check-item">
+
+                    <input type="checkbox">
+
+                    <span>
+                        No spelling or grammar mistakes
+                    </span>
+
+                </label>
+
+
+                <label class="check-item">
+
+                    <input type="checkbox">
+
+                    <span>
+                        Skills match the target job
+                    </span>
+
+                </label>
+
+
+                <label class="check-item">
+
+                    <input type="checkbox">
+
+                    <span>
+                        Projects include technologies used
+                    </span>
+
+                </label>
+
+
+                <label class="check-item">
+
+                    <input type="checkbox">
+
+                    <span>
+                        Resume is saved as PDF
+                    </span>
+
+                </label>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     RESUME FORMATS
+===================================================== -->
+
+<section class="formats-section"
+         id="formats">
+
+    <div class="page-container">
+
+
+        <div class="section-heading-center">
+
+            <span class="section-label">
+                DEMO RESUME FORMATS
+            </span>
+
+            <h2>
+                Choose a Resume Format
+            </h2>
+
+            <p>
+                Explore formats suitable for different
+                placement targets.
+            </p>
+
+        </div>
+
+
+        <!-- Company Type Tabs -->
+
+        <div class="resume-tabs">
+
+            <button class="resume-tab active"
+                    data-type="service">
+
+                <i class="fa-solid fa-building"></i>
+
+                Service-Based Companies
+
+            </button>
+
+
+            <button class="resume-tab"
+                    data-type="product">
+
+                <i class="fa-solid fa-rocket"></i>
+
+                Product-Based Companies
+
+            </button>
+
+        </div>
+
+
+
+        <!-- ================= SERVICE RESUMES ================= -->
+
+        <div class="resume-format-grid"
+             id="serviceFormats">
+
+
+            <!-- FORMAT 1 -->
+
+            <article class="format-card">
+
+                <div class="format-top lavender-bg">
+
+                    <div class="format-icon">
+
+                        <i class="fa-solid fa-file-lines"></i>
+
+                    </div>
+
+                    <span class="format-number">
+                        FORMAT 01
+                    </span>
+
+                </div>
+
+
+                <div class="format-body">
+
+                    <div class="format-company">
+
+                        <span>
+                            Service-Based
+                        </span>
+
+                        <div class="mini-company">
+                            TCS • Infosys
+                        </div>
+
+                    </div>
+
+
+                    <h3>
+                        Clean Fresher Resume
+                    </h3>
+
+
+                    <p>
+                        Simple one-page format focused on
+                        education, technical skills, projects,
+                        certifications and achievements.
+                    </p>
+
+
+                    <div class="format-tags">
+
+                        <span>
+                            ATS Friendly
+                        </span>
+
+                        <span>
+                            1 Page
+                        </span>
+
+                        <span>
+                            Fresher
+                        </span>
+
+                    </div>
+
+
+                    <button class="view-resume-btn"
+                            onclick="openResume('service1')">
+
+                        View Demo
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- FORMAT 2 -->
+
+            <article class="format-card">
+
+                <div class="format-top blue-bg">
+
+                    <div class="format-icon">
+
+                        <i class="fa-solid fa-file-circle-check"></i>
+
+                    </div>
+
+                    <span class="format-number">
+                        FORMAT 02
+                    </span>
+
+                </div>
+
+
+                <div class="format-body">
+
+                    <div class="format-company">
+
+                        <span>
+                            Service-Based
+                        </span>
+
+                        <div class="mini-company">
+                            Accenture • Wipro
+                        </div>
+
+                    </div>
+
+
+                    <h3>
+                        Skills & Projects Resume
+                    </h3>
+
+
+                    <p>
+                        Highlights technical skills, internships,
+                        projects and problem-solving experience
+                        for service-company placements.
+                    </p>
+
+
+                    <div class="format-tags">
+
+                        <span>
+                            ATS Friendly
+                        </span>
+
+                        <span>
+                            Skills Focus
+                        </span>
+
+                        <span>
+                            Fresher
+                        </span>
+
+                    </div>
+
+
+                    <button class="view-resume-btn"
+                            onclick="openResume('service2')">
+
+                        View Demo
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+
+
+        <!-- ================= PRODUCT RESUMES ================= -->
+
+        <div class="resume-format-grid hidden"
+             id="productFormats">
+
+
+            <!-- FORMAT 3 -->
+
+            <article class="format-card">
+
+                <div class="format-top mint-bg">
+
+                    <div class="format-icon">
+
+                        <i class="fa-solid fa-code"></i>
+
+                    </div>
+
+                    <span class="format-number">
+                        FORMAT 03
+                    </span>
+
+                </div>
+
+
+                <div class="format-body">
+
+                    <div class="format-company">
+
+                        <span>
+                            Product-Based
+                        </span>
+
+                        <div class="mini-company">
+                            Amazon • Microsoft
+                        </div>
+
+                    </div>
+
+
+                    <h3>
+                        Technical Resume
+                    </h3>
+
+
+                    <p>
+                        Technical-first format emphasizing
+                        DSA, programming languages, projects,
+                        internships and measurable impact.
+                    </p>
+
+
+                    <div class="format-tags">
+
+                        <span>
+                            ATS Friendly
+                        </span>
+
+                        <span>
+                            Technical
+                        </span>
+
+                        <span>
+                            DSA
+                        </span>
+
+                    </div>
+
+
+                    <button class="view-resume-btn"
+                            onclick="openResume('product1')">
+
+                        View Demo
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </article>
+
+
+
+            <!-- FORMAT 4 -->
+
+            <article class="format-card">
+
+                <div class="format-top peach-bg">
+
+                    <div class="format-icon">
+
+                        <i class="fa-solid fa-rocket"></i>
+
+                    </div>
+
+                    <span class="format-number">
+                        FORMAT 04
+                    </span>
+
+                </div>
+
+
+                <div class="format-body">
+
+                    <div class="format-company">
+
+                        <span>
+                            Product-Based
+                        </span>
+
+                        <div class="mini-company">
+                            Google • Adobe
+                        </div>
+
+                    </div>
+
+
+                    <h3>
+                        Impact-Focused Resume
+                    </h3>
+
+
+                    <p>
+                        Uses concise bullet points with
+                        action verbs, technical depth and
+                        measurable project achievements.
+                    </p>
+
+
+                    <div class="format-tags">
+
+                        <span>
+                            ATS Friendly
+                        </span>
+
+                        <span>
+                            Impact
+                        </span>
+
+                        <span>
+                            Technical
+                        </span>
+
+                    </div>
+
+
+                    <button class="view-resume-btn"
+                            onclick="openResume('product2')">
+
+                        View Demo
+
+                        <i class="fa-solid fa-arrow-right"></i>
+
+                    </button>
+
+                </div>
+
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     RESUME TIPS
+===================================================== -->
+
+<section class="resume-tips">
+
+    <div class="page-container">
+
+        <div class="section-heading-center">
+
+            <span class="section-label">
+                RESUME TIPS
+            </span>
+
+            <h2>
+                Make Your Resume Stronger
+            </h2>
+
+        </div>
+
+
+        <div class="tips-grid">
+
+
+            <div class="tip-card">
+
+                <div class="tip-number">
+                    01
+                </div>
+
+                <h3>
+                    Use Action Verbs
+                </h3>
+
+                <p>
+                    Use words such as Developed,
+                    Implemented, Designed, Optimized,
+                    Automated and Analyzed.
+                </p>
+
+            </div>
+
+
+            <div class="tip-card">
+
+                <div class="tip-number">
+                    02
+                </div>
+
+                <h3>
+                    Quantify Results
+                </h3>
+
+                <p>
+                    Whenever possible, mention numbers,
+                    percentages, users, performance
+                    improvements or project scale.
+                </p>
+
+            </div>
+
+
+            <div class="tip-card">
+
+                <div class="tip-number">
+                    03
+                </div>
+
+                <h3>
+                    Customize for the Job
+                </h3>
+
+                <p>
+                    Modify your skills and project
+                    descriptions according to the
+                    job description.
+                </p>
+
+            </div>
+
+
+            <div class="tip-card">
+
+                <div class="tip-number">
+                    04
+                </div>
+
+                <h3>
+                    Keep It Concise
+                </h3>
+
+                <p>
+                    For most freshers, a focused
+                    one-page resume is easier to scan
+                    and review.
+                </p>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+     RESUME VIEW MODAL
+===================================================== -->
+
+<div class="resume-modal"
+     id="resumeModal">
+
+    <div class="resume-modal-overlay"
+         onclick="closeResume()">
+    </div>
+
+
+    <div class="resume-modal-content">
+
+        <button class="resume-modal-close"
+                onclick="closeResume()">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+        <div class="demo-toolbar">
+
+            <div>
+
+                <span class="demo-label">
+                    ATS-FRIENDLY DEMO
+                </span>
+
+                <h3 id="demoTitle">
+                    Resume Format
+                </h3>
+
+            </div>
+
+
+            <button class="print-btn"
+                    onclick="printResume()">
+
+                <i class="fa-solid fa-print"></i>
+
+                Print / Save PDF
+
+            </button>
+
+        </div>
+
+
+        <div class="resume-preview"
+             id="resumePreview">
+
+            <!-- Javascript inserts resume -->
+
+        </div>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     LOGIN MODAL
+===================================================== -->
+
+<div class="login-modal"
+     id="loginModal">
+
+    <div class="login-overlay"
+         onclick="closeLogin()">
+    </div>
+
+
+    <div class="login-box">
+
+        <button class="modal-close"
+                onclick="closeLogin()">
+
+            <i class="fa-solid fa-xmark"></i>
+
+        </button>
+
+
+        <div class="login-icon">
+
+            <i class="fa-solid fa-user-graduate"></i>
+
+        </div>
+
+
+        <h2>
+            Student Login
+        </h2>
+
+
+        <p>
+            Login to save your preparation progress.
+        </p>
+
+
+        <form id="loginForm">
+
+
+            <div class="input-group">
+
+                <label>
+                    Email Address
+                </label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-solid fa-envelope"></i>
+
+                    <input type="email"
+                           id="loginEmail"
+                           placeholder="Enter your email"
+                           required>
+
+                </div>
+
+            </div>
+
+
+            <div class="input-group">
+
+                <label>
+                    Password
+                </label>
+
+                <div class="input-wrapper">
+
+                    <i class="fa-solid fa-lock"></i>
+
+                    <input type="password"
+                           id="loginPassword"
+                           placeholder="Enter your password"
+                           required>
+
+                    <button type="button"
+                            id="togglePassword">
+
+                        <i class="fa-solid fa-eye"></i>
+
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <button type="submit"
+                    class="login-submit">
+
+                Login
+
+            </button>
+
+
+            <p class="login-message"
+               id="loginMessage">
+            </p>
+
+        </form>
+
+    </div>
+
+</div>
+
+
+
+<!-- =====================================================
+     FOOTER
+===================================================== -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-brand">
+
+            <a href="index.html"
+               class="logo">
+
+                <span class="logo-icon">
+                    <i class="fa-solid fa-code"></i>
+                </span>
+
+                Lets<span>Prep</span>
+
+            </a>
+
+
+            <p>
+                Your all-in-one placement preparation platform.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <a href="index.html">
+                Home
+            </a>
+
+            <a href="dashboard.html">
+                Dashboard
+            </a>
+
+            <a href="aptitude.html">
+                Aptitude
+            </a>
+
+            <a href="dsa.html">
+                DSA
+            </a>
+
+            <a href="companies.html">
+                Companies
+            </a>
+
+            <a href="resume.html">
+                Resume
+            </a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 LetsPrep. Built for students.
+        </p>
+
+    </div>
+
+</footer>
+
+
+
+<script src="resume.js"></script>
+
+</body>
+
+</html>

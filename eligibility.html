@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LetsPrep | Target Company Dashboard</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="eligibility.css">
+</head>
+
+<body>
+
+    <!-- =====================================================
+         LETSPREP NAVBAR
+    ====================================================== -->
+
+    <header class="navbar">
+        <div class="nav-container">
+
+            <a href="index.html" class="logo">
+                <span class="logo-icon">
+                    <i class="fa-solid fa-graduation-cap"></i>
+                </span>
+
+                <span>Lets<span>Prep</span></span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu">
+
+                <a href="index.html" class="nav-link">
+                    Home
+                </a>
+
+                <a href="dashboard.html" class="nav-link">
+                    Dashboard
+                </a>
+
+                <a href="aptitude.html" class="nav-link">
+                    Aptitude Prep
+                </a>
+
+                <a href="dsa.html" class="nav-link">
+                    DSA Sheet
+                </a>
+
+                <a href="companies.html" class="nav-link">
+                    Company Resources
+                </a>
+
+                <a href="eligibility.html" class="nav-link active">
+                    Eligibility &amp; Criteria
+                </a>
+
+                <a href="resume.html" class="nav-link">
+                    Resume Prep
+                </a>
+
+                <button
+                    class="login-btn mobile-login"
+                    type="button"
+                    onclick="openLogin()">
+
+                    <i class="fa-solid fa-user"></i>
+                    Student Login
+
+                </button>
+
+            </nav>
+
+            <button
+                class="login-btn desktop-login"
+                type="button"
+                onclick="openLogin()">
+
+                <i class="fa-solid fa-user"></i>
+                Student Login
+
+            </button>
+
+            <button
+                class="menu-toggle"
+                id="menuToggle"
+                type="button"
+                aria-label="Open navigation menu"
+                aria-expanded="false">
+
+                <i class="fa-solid fa-bars"></i>
+
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- =====================================================
+         ORIGINAL PAGE CONTENT
+    ====================================================== -->
+
+    <section class="page-banner">
+
+        <span class="eyebrow">
+            Opportunity Engine
+        </span>
+
+        <h2>
+            Your Company Matches
+        </h2>
+
+        <p>
+            Enter your academic scores below to instantly generate a targeted list of placement drives you are eligible to attend.
+        </p>
+
+    </section>
+
+
+    <main class="dashboard-container">
+
+        <section class="input-section">
+
+            <h3>
+                Academic Profile
+            </h3>
+
+            <div class="form-grid">
+
+                <div class="input-group">
+
+                    <label for="tenthMarks">
+                        10th Std. (%)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="tenthMarks"
+                        placeholder="e.g., 78"
+                        min="0"
+                        max="100">
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="twelfthMarks">
+                        12th / Diploma (%)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="twelfthMarks"
+                        placeholder="e.g., 72"
+                        min="0"
+                        max="100">
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="degreeMarks">
+                        Undergrad Degree (%)
+                    </label>
+
+                    <input
+                        type="number"
+                        id="degreeMarks"
+                        placeholder="e.g., 68"
+                        min="0"
+                        max="100">
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="activeBacklogs">
+                        Active Backlogs
+                    </label>
+
+                    <input
+                        type="number"
+                        id="activeBacklogs"
+                        placeholder="0"
+                        min="0">
+
+                </div>
+
+            </div>
+
+
+            <div class="action-row">
+
+                <button
+                    class="submit-btn"
+                    onclick="generateMatches()">
+
+                    Unlock My Opportunities
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <section
+            id="resultsSection"
+            class="results-section">
+
+            <div class="results-header">
+
+                <h3>
+                    Target Companies Based on Your Profile
+                </h3>
+
+                <p>
+                    Focus your aptitude preparation toward the companies you qualify for.
+                </p>
+
+            </div>
+
+
+            <div
+                class="company-grid"
+                id="companyGrid">
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer>
+
+        &copy; 2026 LetsPrep | Practice &bull; Track &bull; Improve
+
+    </footer>
+
+
+    <!-- Font Awesome -->
+    <script
+        src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/js/all.min.js">
+    </script>
+
+    <!-- Eligibility JavaScript -->
+    <script src="eligibility.js"></script>
+
+</body>
+</html>
